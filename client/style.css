@@ -415,6 +415,7 @@ button {
     border-top: 1px solid var(--border);
     position:fixed;
 bottom:0;
+    width:100%;
 }
 
 .message-form input {
