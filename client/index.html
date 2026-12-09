@@ -1,0 +1,118 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ChitChat - Real-time Messaging</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app-container">
+
+    <aside class="sidebar">
+        <div class="brand">
+            <div class="brand-icon">C</div>
+            <h2>ChitChat</h2>
+        </div>
+
+        <div class="user-profile">
+            <div class="avatar" id="userAvatar">G</div>
+            <div class="profile-info">
+                <h4 id="profileName">Guest</h4>
+                <span>My Account</span>
+            </div>
+            <button class="edit-btn" id="changeNameBtn" title="Change username">✎</button>
+        </div>
+
+        <div class="sidebar-heading">MESSAGES</div>
+
+        <div class="conversation active">
+            <div class="conversation-icon">#</div>
+            <div class="conversation-info">
+                <h4>General Chat</h4>
+                <p>Public conversation</p>
+            </div>
+            <span class="online-indicator"></span>
+        </div>
+
+        <div class="online-section">
+            <div class="online-heading">
+                <span>ONLINE USERS</span>
+                <span id="onlineCount">0</span>
+            </div>
+
+            <div id="onlineUsers" class="online-users">
+                <p class="empty-online">Waiting for users...</p>
+            </div>
+        </div>
+
+        <div class="sidebar-footer">
+            <span class="status-dot" id="connectionDot"></span>
+            <span id="connectionText">Connecting...</span>
+        </div>
+    </aside>
+
+    <main class="chat-area">
+
+        <header class="chat-header">
+            <div class="room-icon">#</div>
+
+            <div class="room-info">
+                <h3>General Chat</h3>
+                <p><span class="small-dot"></span> Public room</p>
+            </div>
+
+            <div class="header-info" title="General public conversation">i</div>
+        </header>
+
+        <section class="messages-container" id="messagesContainer">
+            <div class="messages-list" id="messagesList">
+                <div class="welcome-message">
+                    <h3>Welcome to ChitChat!</h3>
+                    <p>Start a conversation with other connected users.</p>
+                </div>
+            </div>
+        </section>
+
+        <form class="message-form" id="messageForm">
+            <input
+                type="text"
+                id="messageInput"
+                placeholder="Write a message..."
+                autocomplete="off"
+                maxlength="5000"
+                required
+            >
+            <button type="submit" id="sendButton" disabled>➤</button>
+        </form>
+
+        <p class="input-hint">Press Enter to send your message</p>
+
+    </main>
+</div>
+
+<!-- Username modal -->
+<div class="modal" id="usernameModal">
+    <form class="modal-box" id="usernameForm">
+        <div class="modal-logo">C</div>
+        <h2>Welcome to ChitChat</h2>
+        <p>Enter a username to join the conversation.</p>
+
+        <input
+            type="text"
+            id="usernameInput"
+            placeholder="Enter your username"
+            maxlength="50"
+            required
+        >
+
+        <button type="submit">Join Chat</button>
+        <p id="usernameError" class="error-message"></p>
+    </form>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
