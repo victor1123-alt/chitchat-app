@@ -5,7 +5,7 @@ const WebSocket = require("ws");
 const path = require("path");
 require("dotenv").config();
 
-const sequelize = require("./config/database");
+const sequelize = require("../config/database");
 const User = require("./models/User");
 const Message = require("./models/Message");
 
